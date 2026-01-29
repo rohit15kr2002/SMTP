@@ -137,7 +137,7 @@ def send_emails_from_excel(excel_file, sender_email, sender_password, email_subj
 if __name__ == "__main__":
     # Configuration
     # IMPORTANT: Use raw strings (r"...") for Windows file paths to avoid escape sequence issues
-    EXCEL_FILE = r"E:\Brave Downloads\emails.xlsx"  # Excel file with 'email' column only
+    EXCEL_FILE = r"emails.xlsx"  # Excel file with 'email' column only
     SENDER_EMAIL = "rohit15kr2002@gmail.com"
     SENDER_PASSWORD = "rkzd vqza hwzk kokv"
     
@@ -148,7 +148,7 @@ if __name__ == "__main__":
     # Optional attachments (list of file paths)
     # IMPORTANT: Use raw strings (r"...") or double backslashes for Windows paths
     attachments = [
-        r"D:\rohit\Rohit_Kumar_Resume.pdf"
+        r"Rohit_Kumar_Resume.pdf"
         # Alternative syntax: "D:\\rohit\\Rohit_Kumar_Resume.pdf"
         # Add more files: r"C:\path\to\file2.docx",
     ]
