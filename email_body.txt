@@ -1,0 +1,25 @@
+Dear Hiring Manager,
+
+I hope this email finds you well. I am writing to express my interest in Backend Software Engineer opportunities, particularly roles focused on high-performance C++ development and low-latency systems.
+
+I am currently working as a Software Developer at SynapseWave Innovations, with over two years of experience building ultra-low-latency trading infrastructure. My work has primarily involved designing and optimizing performance-critical backend systems used in real-time trading environments.
+
+Some key highlights of my experience include:
+
+Optimized C++ trading modules, reducing order-to-market latency by 40% (from 8 ms to 4.8 ms), while reliably handling 50K+ messages per second with 99.99% uptime in production
+
+Architected Redis and Kafka-based pipelines processing over 2 million trades daily with a 99.9% delivery guarantee
+
+Migrated eight legacy Windows-based modules to modern, cross-platform C++17, reducing deployment time by 60% and lowering memory usage by 25%
+
+My technical expertise includes modern C++ (C++14/17), multithreading, FIX protocol, lock-free programming, microservices architecture, and performance profiling. I also have hands-on experience with production deployments using Kubernetes, Grafana, and CI/CD pipelines via Jenkins. I am particularly passionate about system optimization and building reliable, scalable backend services where performance directly impacts business outcomes.
+
+I have attached my resume for your review. I would welcome the opportunity to discuss how my background in low-latency systems and backend engineering could add value to your team.
+
+Thank you for your time and consideration. I look forward to connecting.
+
+Best regards,
+Rohit Kumar
+📞 +91 8863919351
+✉️ rohit15kr2002@gmail.com
+🔗 https://www.linkedin.com/in/rohitkcppdev/
